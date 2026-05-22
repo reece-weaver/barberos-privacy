@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authoring-engine"
+version = "0.1.0"
+description = "An 800+ parameter engine for gathering knowledge, finding connections, and authoring short-form fiction."
+requires-python = ">=3.10"
+authors = [{ name = "barberos-privacy" }]
+license = { text = "MIT" }
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+authoring-engine = "authoring_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["authoring_engine*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
