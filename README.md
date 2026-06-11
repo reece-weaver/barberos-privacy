@@ -1,3 +1,24 @@
+# Parameter Engines
+
+Two zero-dependency engines that drive creative generation through large,
+research-grounded parameter registries:
+
+- **Authoring Engine** (`authoring_engine/`) — short-form fiction, ~850 craft
+  parameters. Documented below.
+- **Music Skeleton Engine** (`music_engine/`) — analyzes any MIDI file and
+  generates DAW-ready song skeletons (key, BPM, chord chart with roman
+  numerals, melody, bass, drums) from a **33,350-parameter** weighted music
+  model. See [`music_engine/README.md`](music_engine/README.md).
+
+```bash
+python -m music_engine.cli params --count          # 33350
+python -m music_engine.cli analyze song.mid
+python -m music_engine.cli generate --prompt "a nostalgic lofi beat in F minor"
+python -m music_engine.cli serve                   # web app
+```
+
+---
+
 # Authoring Engine
 
 A short-form fiction authoring engine driven by **800+ named craft parameters**.

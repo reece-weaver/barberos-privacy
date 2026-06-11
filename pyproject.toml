@@ -18,10 +18,11 @@ dev = ["pytest>=7", "ruff>=0.4"]
 
 [project.scripts]
 authoring-engine = "authoring_engine.cli:main"
+music-engine = "music_engine.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["authoring_engine*"]
+include = ["authoring_engine*", "music_engine*"]
 
 [tool.ruff]
 line-length = 110
